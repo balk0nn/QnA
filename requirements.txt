@@ -3,7 +3,9 @@ uvicorn[standard]
 SQLAlchemy
 psycopg2-binary
 alembic
+mako
 pydantic
+pydantic_settings
 pytest
 httpx
 python-dotenv

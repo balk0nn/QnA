@@ -1,7 +1,8 @@
 """Application configuration.
 """
 
-from pydantic import BaseSettings, PostgresDsn
+from pydantic_settings import BaseSettings
+from pydantic import PostgresDsn, ConfigDict
 
 
 class Settings(BaseSettings):
@@ -11,9 +12,7 @@ class Settings(BaseSettings):
     APP_HOST: str = "0.0.0.0"
     APP_PORT: int = 8000
 
-    class Config:
-
-        env_file = ".env"
+    model_config = ConfigDict(env_file=".env")
 
 
 settings = Settings()
